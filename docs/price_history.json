@@ -1,55 +1,5 @@
 [
   {
-    "date": "2026-09-22",
-    "fetched_at": "2026-09-22 05:07 UTC",
-    "prices": {
-      "DEL": {
-        "airline": "GF",
-        "departure_at": "2027-02-24T07:15:00+04:00",
-        "return_at": "2027-03-03T05:40:00+05:30",
-        "expires_at": "2026-09-22T06:07:07Z",
-        "price": 210,
-        "flight_number": 561,
-        "duration": 2180,
-        "duration_to": 335,
-        "duration_back": 395
-      },
-      "MNL": {
-        "airline": "EY",
-        "departure_at": "2026-10-01T11:55:00+04:00",
-        "return_at": "2026-10-09T05:50:00+08:00",
-        "expires_at": "2026-09-22T06:07:07Z",
-        "price": 376,
-        "flight_number": 693,
-        "duration": 3120,
-        "duration_to": 630,
-        "duration_back": 615
-      },
-      "DAC": {
-        "airline": "GF",
-        "departure_at": "2026-11-07T23:55:00+04:00",
-        "return_at": "2027-01-06T09:50:00+06:00",
-        "expires_at": "2026-09-22T06:07:07Z",
-        "price": 295,
-        "flight_number": 567,
-        "duration": 3095,
-        "duration_to": 415,
-        "duration_back": 490
-      },
-      "CAI": {
-        "airline": "EY",
-        "departure_at": "2026-11-10T23:50:00+04:00",
-        "return_at": "2026-11-18T19:00:00+02:00",
-        "expires_at": "2026-09-22T06:07:07Z",
-        "price": 219,
-        "flight_number": 697,
-        "duration": 2005,
-        "duration_to": 315,
-        "duration_back": 270
-      }
-    }
-  },
-  {
     "date": "2026-09-23",
     "fetched_at": "2026-09-23 05:06 UTC",
     "prices": {
@@ -5404,6 +5354,67 @@
         "departure_at": "2027-03-01T11:50:00+04:00",
         "return_at": "2027-03-04T07:25:00+02:00",
         "expires_at": "2026-12-22T13:22:26Z",
+        "price": 271,
+        "flight_number": 693,
+        "duration": 3110,
+        "duration_to": 315,
+        "duration_back": 270
+      }
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "fetched_at": "2026-12-23 11:57 UTC",
+    "prices": {
+      "DEL": {
+        "airline": "WY",
+        "departure_at": "2027-03-23T04:35:00+04:00",
+        "return_at": "2027-03-23T15:50:00+05:30",
+        "expires_at": "2026-12-23T12:57:31Z",
+        "price": 297,
+        "flight_number": 241,
+        "duration": 395,
+        "duration_to": 175,
+        "duration_back": 220
+      },
+      "MNL": {
+        "airline": "WY",
+        "departure_at": "2027-07-01T09:15:00+04:00",
+        "return_at": "2027-07-30T07:45:00+08:00",
+        "expires_at": "2026-12-23T12:57:32Z",
+        "price": 718,
+        "flight_number": 843,
+        "duration": 1010,
+        "duration_to": 515,
+        "duration_back": 495
+      },
+      "KHI": {
+        "airline": "EY",
+        "departure_at": "2027-01-20T23:50:00+04:00",
+        "return_at": "2027-02-24T21:25:00+05:00",
+        "expires_at": "2026-12-23T12:57:32Z",
+        "price": 196,
+        "flight_number": 697,
+        "duration": 1855,
+        "duration_to": 200,
+        "duration_back": 210
+      },
+      "DAC": {
+        "airline": "IX",
+        "departure_at": "2027-02-01T23:45:00+04:00",
+        "return_at": "2027-02-04T11:45:00+06:00",
+        "expires_at": "2026-12-23T12:57:32Z",
+        "price": 393,
+        "flight_number": 314,
+        "duration": 1320,
+        "duration_to": 365,
+        "duration_back": 390
+      },
+      "CAI": {
+        "airline": "EY",
+        "departure_at": "2027-03-01T11:50:00+04:00",
+        "return_at": "2027-03-04T07:25:00+02:00",
+        "expires_at": "2026-12-23T12:57:33Z",
         "price": 271,
         "flight_number": 693,
         "duration": 3110,
